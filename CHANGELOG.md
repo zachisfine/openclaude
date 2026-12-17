@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.39.1](https://github.com/Twigpine/openclaude/compare/v0.39.0...v0.39.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **dream:** cap the background dream at 30 turns ([#2660](https://github.com/Twigpine/openclaude/issues/2660)) ([e3898c0](https://github.com/Twigpine/openclaude/commit/e3898c065ef917acbccf250a409bafdea7a9df2f))
+* **dream:** stamp the consolidation clock when /dream completes ([#2661](https://github.com/Twigpine/openclaude/issues/2661)) ([34dd15a](https://github.com/Twigpine/openclaude/commit/34dd15aac6c9fa0e9f2d00998dc8c8a32b2c186c))
+* **env:** support TWIGPINE settings for the custom model picker ([#2671](https://github.com/Twigpine/openclaude/issues/2671)) ([2fb88b8](https://github.com/Twigpine/openclaude/commit/2fb88b8f9820f2cb2a3fc3389091feb118ca4e78))
+* **memdir:** index memories under their name frontmatter field ([#2656](https://github.com/Twigpine/openclaude/issues/2656)) ([2993701](https://github.com/Twigpine/openclaude/commit/2993701e5676016af9c3aac74728c232e70eae2e))
+* **memdir:** only use the team memory prompt when sync can run ([#2662](https://github.com/Twigpine/openclaude/issues/2662)) ([79eb2af](https://github.com/Twigpine/openclaude/commit/79eb2afdfd8beed656559d0926f77e3dd54004ab))
+* **memdir:** reuse the persisted search index instead of always rebuilding ([#2657](https://github.com/Twigpine/openclaude/issues/2657)) ([f24678c](https://github.com/Twigpine/openclaude/commit/f24678cddba69417d0adf523fff345851336b2ae))
+* **memdir:** share one traversal rule between memory scan and index ([#2658](https://github.com/Twigpine/openclaude/issues/2658)) ([56a9ab4](https://github.com/Twigpine/openclaude/commit/56a9ab4d78e66cb9f2b7f4759d5a88edccd8d862))
+* **memdir:** tell the model when a memory index outgrows its load cap ([#2663](https://github.com/Twigpine/openclaude/issues/2663)) ([2be5377](https://github.com/Twigpine/openclaude/commit/2be53777a43a559a0632f94700a40165be4e2dcf))
+* **memory:** prevent overlapping dreams, stamp on success and require GitHub for team prompts ([#2670](https://github.com/Twigpine/openclaude/issues/2670)) ([0df5f64](https://github.com/Twigpine/openclaude/commit/0df5f64ebafee9ab5a920c891666a5f82696aec5))
+* **openai:** refresh the direct GPT catalog with Astra, Sol, Terra and Luna ([#2669](https://github.com/Twigpine/openclaude/issues/2669)) ([7e5b907](https://github.com/Twigpine/openclaude/commit/7e5b9078106c0a9f1a49d6311dd984f7359168b8))
+* **openai:** replace retiring direct OpenAI defaults with GPT-6 Luna ([#2668](https://github.com/Twigpine/openclaude/issues/2668)) ([db8a2d7](https://github.com/Twigpine/openclaude/commit/db8a2d72be7e6915f1d753a5f780c85dd1af2015))
+* **query:** explain unavailable compaction at the active-message limit ([#2667](https://github.com/Twigpine/openclaude/issues/2667)) ([cbf33d2](https://github.com/Twigpine/openclaude/commit/cbf33d27582b642e7d0101c3e7f9f5bad1764f5f))
+
 ## [0.39.0](https://github.com/Twigpine/openclaude/compare/v0.38.0...v0.39.0) (2026-12-15)
 
 
